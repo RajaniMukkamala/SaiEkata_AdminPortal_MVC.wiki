@@ -23,9 +23,3 @@
 7. IdCards
 
 
-
-# **Tables Schema**
-
-**Countries**
-
-
