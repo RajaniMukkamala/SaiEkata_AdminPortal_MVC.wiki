@@ -118,5 +118,36 @@
 | IsActive| bit|     |
 
 
+**13. Members ** : This table contains information of the Users
+|  ColumnName | DataType  |  Remarks |
+| ------------ | ------------ | ------------ |
+| MemberId | bigint(20) | Sno from old Table |
+| FirstName | varchar(50) |  |
+| MiddleName | varchar(30) |  |
+| LastName | varchar(50) |  |
+| Address | varchar(255) |  |
+| City | varchar(50) |  |
+| DistrictId | Int|  |
+| PostalCode | varchar(10) |  |
+| HomePhone | varchar(15) |  |
+| WorkPhone |  varchar(15)  |  |
+| MobilePhone |  varchar(15)  |  |
+| EmailAddress | varchar(50) |  |
+| Gender | tinyint(1) |  |
+| StatusId | Int |  |
+| parent_sno | bigint(20) |  |
+| gcm_id | varchar(250) |  |
+| AgeRangeId | int |  |
+| BirthDay | int |  |
+| BirthMonth | int |  |
+| HashedPassword | varchar(250) |  |
+| SaltPassword |  | varchar(250) |
+| CreatedDate | DateTime |  |
+| ModifiedDate | DateTime |  |
+| ModifiedBy | bigint(20) |  |
+
+
+
+
 
 
