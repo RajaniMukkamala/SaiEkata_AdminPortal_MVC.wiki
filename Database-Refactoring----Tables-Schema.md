@@ -9,6 +9,7 @@
 |  Name |  varchar(100) |   |
 | IsActive| bit|     |  
 
+
 **2. States** : This table contains the list of States associated with Country
 
 |  ColumnName | DataType  |  Remarks |
@@ -18,6 +19,7 @@
 |  Name |  varchar(100) |   |
 | IsActive| bit|     |
 
+
 **3. Districts** : This table contains the list of Districts associated with States
 
 
@@ -25,5 +27,15 @@
 | ------------ | ------------ | ------------ |
 | DistrictId| Int (pk)| |
 |  StateId|  Int (fk) | Referred from States Table  |
+|  Name |  varchar(100) |   |
+| IsActive| bit|     |
+
+
+**4. Samitis** : This table contains the list of Samitis associated with District
+
+|  ColumnName | DataType  |  Remarks |
+| ------------ | ------------ | ------------ |
+| SamitiId| Int (pk)| |
+|  DistrictId|  Int (fk) | Referred from Districts Table  |
 |  Name |  varchar(100) |   |
 | IsActive| bit|     |
